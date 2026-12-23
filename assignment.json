@@ -243,10 +243,14 @@
    "child": false,
    "docPath": "frontend-tools",
    "reachable": "sidebar",
-   "status": "✅",
-   "findings": [],
+   "status": "❌",
+   "findings": [
+    2
+   ],
    "links": [],
-   "notes": []
+   "notes": [
+    "Issue: the page's .NET Harness agent does not work as published: Microsoft.Agents.AI.Harness is never installed, the AsHarnessAgent(maxContext, maxOutput, options) call does not compile on 1.19.0/1.29.0 (CS1503), and once fixed every run fails (OpenAI 400 web_search_options, web search on by default)."
+   ]
   },
   {
    "id": "tool-based",
@@ -256,10 +260,13 @@
    "child": true,
    "docPath": "generative-ui/tool-based",
    "reachable": "sidebar",
-   "status": "✅",
-   "findings": [],
+   "status": "❌",
+   "findings": [
+    2
+   ],
    "links": [],
    "notes": [
+    "Issue: the page's .NET Harness agent does not work as published: Microsoft.Agents.AI.Harness is never installed, the AsHarnessAgent(maxContext, maxOutput, options) call does not compile on 1.19.0/1.29.0 (CS1503), and once fixed every run fails (OpenAI 400 web_search_options, web search on by default).",
     "Note: bar-chart.tsx, pie-chart.tsx and suggestions.ts are missing from the demo code (team doc)."
    ]
   },
@@ -429,9 +436,13 @@
    "child": false,
    "docPath": "generative-ui/a2ui/fixed-schema",
    "reachable": "sidebar",
-   "status": "✅",
-   "findings": [],
-   "notes": [],
+   "status": "❌",
+   "findings": [
+    2
+   ],
+   "notes": [
+    "Issue: the page's .NET Harness agent does not work as published: Microsoft.Agents.AI.Harness is never installed, the AsHarnessAgent(maxContext, maxOutput, options) call does not compile on 1.19.0/1.29.0 (CS1503), and once fixed every run fails (OpenAI 400 web_search_options, web search on by default)."
+   ],
    "links": []
   },
   {
@@ -494,10 +505,12 @@
    "child": false,
    "docPath": "shared-state",
    "reachable": "sidebar",
-   "status": "N/A",
-   "findings": [],
+   "status": "❌",
+   "findings": [
+    2
+   ],
    "notes": [
-    "Not covered by the team doc (\"Microsoft-agent Harness (.NET)\"): N/A until the owner decides."
+    "Issue: the page's .NET Harness agent does not work as published: Microsoft.Agents.AI.Harness is never installed, the AsHarnessAgent(maxContext, maxOutput, options) call does not compile on 1.19.0/1.29.0 (CS1503), and once fixed every run fails (OpenAI 400 web_search_options, web search on by default)."
    ],
    "links": []
   },
@@ -522,10 +535,14 @@
    "child": false,
    "docPath": "shared-state/agent-readonly",
    "reachable": "sidebar",
-   "status": "✅",
-   "findings": [],
+   "status": "❌",
+   "findings": [
+    2
+   ],
    "links": [],
-   "notes": []
+   "notes": [
+    "Issue: the page's .NET Harness agent does not work as published: Microsoft.Agents.AI.Harness is never installed, the AsHarnessAgent(maxContext, maxOutput, options) call does not compile on 1.19.0/1.29.0 (CS1503), and once fixed every run fails (OpenAI 400 web_search_options, web search on by default)."
+   ]
   },
   {
    "id": "human-in-the-loop",
@@ -535,10 +552,14 @@
    "child": false,
    "docPath": "human-in-the-loop",
    "reachable": "sidebar",
-   "status": "✅",
-   "findings": [],
+   "status": "❌",
+   "findings": [
+    2
+   ],
    "links": [],
-   "notes": []
+   "notes": [
+    "Issue: the page's .NET Harness agent does not work as published: Microsoft.Agents.AI.Harness is never installed, the AsHarnessAgent(maxContext, maxOutput, options) call does not compile on 1.19.0/1.29.0 (CS1503), and once fixed every run fails (OpenAI 400 web_search_options, web search on by default)."
+   ]
   },
   {
    "id": "use-interrupt",
@@ -548,9 +569,13 @@
    "child": true,
    "docPath": "human-in-the-loop/useInterrupt",
    "reachable": "sidebar",
-   "status": "✅",
-   "findings": [],
-   "notes": [],
+   "status": "❌",
+   "findings": [
+    2
+   ],
+   "notes": [
+    "Issue: the page's .NET Harness agent does not work as published: Microsoft.Agents.AI.Harness is never installed, the AsHarnessAgent(maxContext, maxOutput, options) call does not compile on 1.19.0/1.29.0 (CS1503), and once fixed every run fails (OpenAI 400 web_search_options, web search on by default)."
+   ],
    "links": []
   },
   {
@@ -600,10 +625,14 @@
    "child": false,
    "docPath": "multi-agent/subagents",
    "reachable": "sidebar",
-   "status": "✅",
-   "findings": [],
+   "status": "❌",
+   "findings": [
+    2
+   ],
    "links": [],
-   "notes": []
+   "notes": [
+    "Issue: the page's .NET Harness agent does not work as published: Microsoft.Agents.AI.Harness is never installed, the AsHarnessAgent(maxContext, maxOutput, options) call does not compile on 1.19.0/1.29.0 (CS1503), and once fixed every run fails (OpenAI 400 web_search_options, web search on by default)."
+   ]
   },
   {
    "id": "agent-app-context",

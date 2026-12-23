@@ -441,13 +441,17 @@
    "id": "frontend-tools",
    "label": "Frontend Tools",
    "group": "Custom Look and Feel",
-   "status": "✅",
+   "status": "❌",
    "reachable": "sidebar",
    "docUrl": "https://docs.copilotkit.ai/ms-agent-harness-dotnet/frontend-tools",
    "route": "/frontend-tools",
    "prompt": "Change the background to a sunset gradient.",
-   "notes": [],
-   "findings": [],
+   "notes": [
+    "Issue: the page's .NET Harness agent does not work as published: Microsoft.Agents.AI.Harness is never installed, the AsHarnessAgent(maxContext, maxOutput, options) call does not compile on 1.19.0/1.29.0 (CS1503), and once fixed every run fails (OpenAI 400 web_search_options, web search on by default)."
+   ],
+   "findings": [
+    2
+   ],
    "files": [
     {
      "path": "backend/PageAgents/Pages/ChartAgent.cs",
@@ -465,15 +469,18 @@
    "id": "tool-based",
    "label": "Components as Tools",
    "group": "Controlled",
-   "status": "✅",
+   "status": "❌",
    "reachable": "sidebar",
    "docUrl": "https://docs.copilotkit.ai/ms-agent-harness-dotnet/generative-ui/tool-based",
    "route": "/gen-ui-tool-based",
    "prompt": "Show me a pie chart of my monthly expenses: rent 1200, food 400, transport 150.",
    "notes": [
+    "Issue: the page's .NET Harness agent does not work as published: Microsoft.Agents.AI.Harness is never installed, the AsHarnessAgent(maxContext, maxOutput, options) call does not compile on 1.19.0/1.29.0 (CS1503), and once fixed every run fails (OpenAI 400 web_search_options, web search on by default).",
     "Note: bar-chart.tsx, pie-chart.tsx and suggestions.ts are missing from the demo code (team doc)."
    ],
-   "findings": [],
+   "findings": [
+    2
+   ],
    "files": [
     {
      "path": "frontend/app/gen-ui-tool-based/page.tsx",
@@ -741,13 +748,17 @@
    "id": "a2ui-fixed",
    "label": "Fixed Schema A2UI",
    "group": "A2UI",
-   "status": "✅",
+   "status": "❌",
    "reachable": "sidebar",
    "docUrl": "https://docs.copilotkit.ai/ms-agent-harness-dotnet/generative-ui/a2ui/fixed-schema",
    "route": "/a2ui-fixed-schema",
    "prompt": "Find me a flight from SFO to JFK on United for $289.",
-   "notes": [],
-   "findings": [],
+   "notes": [
+    "Issue: the page's .NET Harness agent does not work as published: Microsoft.Agents.AI.Harness is never installed, the AsHarnessAgent(maxContext, maxOutput, options) call does not compile on 1.19.0/1.29.0 (CS1503), and once fixed every run fails (OpenAI 400 web_search_options, web search on by default)."
+   ],
+   "findings": [
+    2
+   ],
    "files": [
     {
      "path": "frontend/app/a2ui-fixed-schema/page.tsx",
@@ -851,15 +862,17 @@
    "id": "shared-state",
    "label": "Shared State",
    "group": "Shared State",
-   "status": "N/A",
+   "status": "❌",
    "reachable": "sidebar",
    "docUrl": "https://docs.copilotkit.ai/ms-agent-harness-dotnet/shared-state",
    "route": "/shared-state-read-write",
    "prompt": "What is my name and which language do I prefer? Also add a note that I love hiking.",
    "notes": [
-    "Not covered by the team doc (\"Microsoft-agent Harness (.NET)\"): N/A until the owner decides."
+    "Issue: the page's .NET Harness agent does not work as published: Microsoft.Agents.AI.Harness is never installed, the AsHarnessAgent(maxContext, maxOutput, options) call does not compile on 1.19.0/1.29.0 (CS1503), and once fixed every run fails (OpenAI 400 web_search_options, web search on by default)."
    ],
-   "findings": [],
+   "findings": [
+    2
+   ],
    "files": [
     {
      "path": "backend/PageAgents/Pages/SharedStateAgent.cs",
@@ -906,13 +919,17 @@
    "id": "agent-readonly",
    "label": "Agent Read-Only Context",
    "group": "Shared State",
-   "status": "✅",
+   "status": "❌",
    "reachable": "sidebar",
    "docUrl": "https://docs.copilotkit.ai/ms-agent-harness-dotnet/shared-state/agent-readonly",
    "route": "/readonly-state-agent-context",
    "prompt": "What is my name, my timezone and my recent activity?",
-   "notes": [],
-   "findings": [],
+   "notes": [
+    "Issue: the page's .NET Harness agent does not work as published: Microsoft.Agents.AI.Harness is never installed, the AsHarnessAgent(maxContext, maxOutput, options) call does not compile on 1.19.0/1.29.0 (CS1503), and once fixed every run fails (OpenAI 400 web_search_options, web search on by default)."
+   ],
+   "findings": [
+    2
+   ],
    "files": [
     {
      "path": "backend/PageAgents/Pages/ReadonlyContextAgent.cs",
@@ -930,13 +947,17 @@
    "id": "human-in-the-loop",
    "label": "HITL Overview",
    "group": "Shared State",
-   "status": "✅",
+   "status": "❌",
    "reachable": "sidebar",
    "docUrl": "https://docs.copilotkit.ai/ms-agent-harness-dotnet/human-in-the-loop",
    "route": "/hitl-in-chat",
    "prompt": "Please book an intro call with the sales team to discuss pricing.",
-   "notes": [],
-   "findings": [],
+   "notes": [
+    "Issue: the page's .NET Harness agent does not work as published: Microsoft.Agents.AI.Harness is never installed, the AsHarnessAgent(maxContext, maxOutput, options) call does not compile on 1.19.0/1.29.0 (CS1503), and once fixed every run fails (OpenAI 400 web_search_options, web search on by default)."
+   ],
+   "findings": [
+    2
+   ],
    "files": [
     {
      "path": "frontend/app/hitl-in-chat/page.tsx",
@@ -954,13 +975,17 @@
    "id": "use-interrupt",
    "label": "Pausing the Agent for Input",
    "group": "Shared State",
-   "status": "✅",
+   "status": "❌",
    "reachable": "sidebar",
    "docUrl": "https://docs.copilotkit.ai/ms-agent-harness-dotnet/human-in-the-loop/useInterrupt",
    "route": "/gen-ui-interrupt",
    "prompt": "Book an intro call with the sales team to discuss pricing.",
-   "notes": [],
-   "findings": [],
+   "notes": [
+    "Issue: the page's .NET Harness agent does not work as published: Microsoft.Agents.AI.Harness is never installed, the AsHarnessAgent(maxContext, maxOutput, options) call does not compile on 1.19.0/1.29.0 (CS1503), and once fixed every run fails (OpenAI 400 web_search_options, web search on by default)."
+   ],
+   "findings": [
+    2
+   ],
    "files": [
     {
      "path": "frontend/app/gen-ui-interrupt/page.tsx",
@@ -1040,13 +1065,17 @@
    "id": "subagents",
    "label": "Sub-agents",
    "group": "Agent Capabilities",
-   "status": "✅",
+   "status": "❌",
    "reachable": "sidebar",
    "docUrl": "https://docs.copilotkit.ai/ms-agent-harness-dotnet/multi-agent/subagents",
    "route": "/subagents",
    "prompt": "Write a short blog post about why cats are great.",
-   "notes": [],
-   "findings": [],
+   "notes": [
+    "Issue: the page's .NET Harness agent does not work as published: Microsoft.Agents.AI.Harness is never installed, the AsHarnessAgent(maxContext, maxOutput, options) call does not compile on 1.19.0/1.29.0 (CS1503), and once fixed every run fails (OpenAI 400 web_search_options, web search on by default)."
+   ],
+   "findings": [
+    2
+   ],
    "files": [
     {
      "path": "backend/PageAgents/Pages/SubagentsAgent.cs",
