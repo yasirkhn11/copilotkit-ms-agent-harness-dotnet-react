@@ -1,0 +1,593 @@
+{
+ "root": "ms-agent-harness-dotnet",
+ "savedAt": "2026-12-23",
+ "pages": {
+  "/ms-agent-dotnet/webmcp": [
+   "/ms-agent-dotnet/frontend-tools"
+  ],
+  "/ms-agent-dotnet/multi-agent/subagents": [
+   "/ms-agent-dotnet/shared-state",
+   "/ms-agent-dotnet/shared-state/streaming"
+  ],
+  "/ms-agent-dotnet/frontend-tools": [
+   "/ms-agent-dotnet/generative-ui",
+   "/ms-agent-dotnet/human-in-the-loop",
+   "/ms-agent-dotnet/inspector"
+  ],
+  "/ms-agent-dotnet/telemetry": [],
+  "/ms-agent-dotnet/build-with-agents": [],
+  "/ms-agent-dotnet/quickstart": [
+   "/ms-agent-dotnet/frontend-tools",
+   "/ms-agent-dotnet/generative-ui/tool-rendering",
+   "/ms-agent-dotnet/human-in-the-loop",
+   "/ms-agent-dotnet/inspector",
+   "/ms-agent-dotnet/intelligence/quickstart",
+   "/ms-agent-dotnet/react-spa",
+   "/ms-agent-dotnet/shared-state"
+  ],
+  "/ms-agent-dotnet/prebuilt-components/chat": [
+   "/ms-agent-dotnet/custom-look-and-feel/css",
+   "/ms-agent-dotnet/custom-look-and-feel/headless-ui",
+   "/ms-agent-dotnet/custom-look-and-feel/slots",
+   "/ms-agent-dotnet/headless-threads",
+   "/ms-agent-dotnet/migrate/v2",
+   "/ms-agent-dotnet/prebuilt-components/copilot-threads-drawer",
+   "/ms-agent-dotnet/prebuilt-components/popup",
+   "/ms-agent-dotnet/prebuilt-components/sidebar"
+  ],
+  "/ms-agent-dotnet/community-frameworks": [],
+  "/ms-agent-dotnet/multimodal-attachments": [],
+  "/ms-agent-dotnet/prebuilt-components/sidebar": [
+   "/ms-agent-dotnet/custom-look-and-feel/slots",
+   "/ms-agent-dotnet/migrate/v2",
+   "/ms-agent-dotnet/prebuilt-components/chat",
+   "/ms-agent-dotnet/prebuilt-components/chat-controls",
+   "/ms-agent-dotnet/prebuilt-components/copilot-threads-drawer",
+   "/ms-agent-dotnet/prebuilt-components/popup"
+  ],
+  "/ms-agent-dotnet/prebuilt-components/popup": [
+   "/ms-agent-dotnet/custom-look-and-feel/slots",
+   "/ms-agent-dotnet/migrate/v2",
+   "/ms-agent-dotnet/prebuilt-components/chat",
+   "/ms-agent-dotnet/prebuilt-components/chat-controls",
+   "/ms-agent-dotnet/prebuilt-components/sidebar"
+  ],
+  "/ms-agent-dotnet/prebuilt-components/chat-controls": [
+   "/ms-agent-dotnet/intelligence/capture-interactions"
+  ],
+  "/ms-agent-dotnet/voice": [
+   "/ms-agent-dotnet/multimodal-attachments"
+  ],
+  "/ms-agent-dotnet/generative-ui/reasoning": [
+   "/ms-agent-dotnet/custom-look-and-feel/reasoning-messages"
+  ],
+  "/ms-agent-dotnet/prebuilt-components/copilot-threads-drawer": [
+   "/ms-agent-dotnet/AG-UI-Streams",
+   "/ms-agent-dotnet/headless-threads",
+   "/ms-agent-dotnet/prebuilt-components/chat",
+   "/ms-agent-dotnet/threads-lifecycle"
+  ],
+  "/ms-agent-dotnet/custom-look-and-feel/slots": [
+   "/ms-agent-dotnet/custom-look-and-feel/markdown",
+   "/ms-agent-dotnet/generative-ui/tool-rendering"
+  ],
+  "/ms-agent-dotnet/custom-look-and-feel/css": [
+   "/ms-agent-dotnet/custom-look-and-feel/headless-ui",
+   "/ms-agent-dotnet/custom-look-and-feel/slots"
+  ],
+  "/ms-agent-dotnet/headless-threads": [
+   "/ms-agent-dotnet/intelligence/quickstart",
+   "/ms-agent-dotnet/intelligence/self-hosting",
+   "/ms-agent-dotnet/intelligence/threads-explained",
+   "/ms-agent-dotnet/prebuilt-components/copilot-threads-drawer",
+   "/ms-agent-dotnet/threads-import",
+   "/ms-agent-dotnet/threads-lifecycle"
+  ],
+  "/ms-agent-dotnet/custom-look-and-feel/markdown": [
+   "/ms-agent-dotnet/custom-look-and-feel/slots",
+   "/ms-agent-dotnet/generative-ui/tool-rendering"
+  ],
+  "/ms-agent-dotnet/custom-look-and-feel/headless-ui": [
+   "/ms-agent-dotnet/custom-look-and-feel/slots",
+   "/ms-agent-dotnet/programmatic-control"
+  ],
+  "/ms-agent-dotnet/custom-look-and-feel/reasoning-messages": [],
+  "/ms-agent-dotnet/generative-ui/tool-based": [
+   "/ms-agent-dotnet/custom-look-and-feel/headless-ui",
+   "/ms-agent-dotnet/generative-ui/tool-rendering",
+   "/ms-agent-dotnet/human-in-the-loop"
+  ],
+  "/ms-agent-dotnet/generative-ui/state-rendering": [
+   "/ms-agent-dotnet/shared-state",
+   "/ms-agent-dotnet/shared-state/streaming"
+  ],
+  "/ms-agent-dotnet/generative-ui/tool-rendering": [],
+  "/ms-agent-dotnet/generative-ui/components": [
+   "/ms-agent-dotnet/generative-ui/components/catalogs",
+   "/ms-agent-dotnet/generative-ui/components/from-a2ui",
+   "/ms-agent-dotnet/generative-ui/components/markdown-mode",
+   "/ms-agent-dotnet/generative-ui/components/standard-catalog",
+   "/ms-agent-dotnet/generative-ui/components/state-and-actions",
+   "/ms-agent-dotnet/generative-ui/components/surfaces",
+   "/ms-agent-dotnet/generative-ui/components/theming",
+   "/ms-agent-dotnet/generative-ui/components/transports",
+   "/ms-agent-dotnet/inspector"
+  ],
+  "/ms-agent-dotnet/generative-ui/components/catalogs": [
+   "/ms-agent-dotnet/generative-ui/components",
+   "/ms-agent-dotnet/generative-ui/components/standard-catalog",
+   "/ms-agent-dotnet/generative-ui/components/state-and-actions"
+  ],
+  "/ms-agent-dotnet/generative-ui/components/state-and-actions": [
+   "/ms-agent-dotnet/generative-ui/components/catalogs"
+  ],
+  "/ms-agent-dotnet/generative-ui/components/standard-catalog": [
+   "/ms-agent-dotnet/generative-ui/components/catalogs",
+   "/ms-agent-dotnet/generative-ui/components/standard-catalog/audio-player",
+   "/ms-agent-dotnet/generative-ui/components/standard-catalog/badge",
+   "/ms-agent-dotnet/generative-ui/components/standard-catalog/blockquote",
+   "/ms-agent-dotnet/generative-ui/components/standard-catalog/bold",
+   "/ms-agent-dotnet/generative-ui/components/standard-catalog/box",
+   "/ms-agent-dotnet/generative-ui/components/standard-catalog/button",
+   "/ms-agent-dotnet/generative-ui/components/standard-catalog/caption",
+   "/ms-agent-dotnet/generative-ui/components/standard-catalog/card",
+   "/ms-agent-dotnet/generative-ui/components/standard-catalog/carousel",
+   "/ms-agent-dotnet/generative-ui/components/standard-catalog/chart",
+   "/ms-agent-dotnet/generative-ui/components/standard-catalog/check-box",
+   "/ms-agent-dotnet/generative-ui/components/standard-catalog/choice-picker",
+   "/ms-agent-dotnet/generative-ui/components/standard-catalog/citation",
+   "/ms-agent-dotnet/generative-ui/components/standard-catalog/code",
+   "/ms-agent-dotnet/generative-ui/components/standard-catalog/column",
+   "/ms-agent-dotnet/generative-ui/components/standard-catalog/date-time-input",
+   "/ms-agent-dotnet/generative-ui/components/standard-catalog/divider",
+   "/ms-agent-dotnet/generative-ui/components/standard-catalog/entity-card",
+   "/ms-agent-dotnet/generative-ui/components/standard-catalog/favicon",
+   "/ms-agent-dotnet/generative-ui/components/standard-catalog/flashcard-flip",
+   "/ms-agent-dotnet/generative-ui/components/standard-catalog/flow",
+   "/ms-agent-dotnet/generative-ui/components/standard-catalog/follow-up",
+   "/ms-agent-dotnet/generative-ui/components/standard-catalog/form",
+   "/ms-agent-dotnet/generative-ui/components/standard-catalog/grid",
+   "/ms-agent-dotnet/generative-ui/components/standard-catalog/html-view",
+   "/ms-agent-dotnet/generative-ui/components/standard-catalog/icon",
+   "/ms-agent-dotnet/generative-ui/components/standard-catalog/image",
+   "/ms-agent-dotnet/generative-ui/components/standard-catalog/image-grid",
+   "/ms-agent-dotnet/generative-ui/components/standard-catalog/italic",
+   "/ms-agent-dotnet/generative-ui/components/standard-catalog/label",
+   "/ms-agent-dotnet/generative-ui/components/standard-catalog/link",
+   "/ms-agent-dotnet/generative-ui/components/standard-catalog/link-card",
+   "/ms-agent-dotnet/generative-ui/components/standard-catalog/list",
+   "/ms-agent-dotnet/generative-ui/components/standard-catalog/map",
+   "/ms-agent-dotnet/generative-ui/components/standard-catalog/markdown",
+   "/ms-agent-dotnet/generative-ui/components/standard-catalog/math",
+   "/ms-agent-dotnet/generative-ui/components/standard-catalog/modal",
+   "/ms-agent-dotnet/generative-ui/components/standard-catalog/popover",
+   "/ms-agent-dotnet/generative-ui/components/standard-catalog/pressable",
+   "/ms-agent-dotnet/generative-ui/components/standard-catalog/pulse-indicator",
+   "/ms-agent-dotnet/generative-ui/components/standard-catalog/radio",
+   "/ms-agent-dotnet/generative-ui/components/standard-catalog/radio-group",
+   "/ms-agent-dotnet/generative-ui/components/standard-catalog/row",
+   "/ms-agent-dotnet/generative-ui/components/standard-catalog/segmented-control",
+   "/ms-agent-dotnet/generative-ui/components/standard-catalog/select",
+   "/ms-agent-dotnet/generative-ui/components/standard-catalog/shimmer-text",
+   "/ms-agent-dotnet/generative-ui/components/standard-catalog/slider",
+   "/ms-agent-dotnet/generative-ui/components/standard-catalog/spacer",
+   "/ms-agent-dotnet/generative-ui/components/standard-catalog/strikethrough",
+   "/ms-agent-dotnet/generative-ui/components/standard-catalog/svg",
+   "/ms-agent-dotnet/generative-ui/components/standard-catalog/table",
+   "/ms-agent-dotnet/generative-ui/components/standard-catalog/tabs",
+   "/ms-agent-dotnet/generative-ui/components/standard-catalog/text",
+   "/ms-agent-dotnet/generative-ui/components/standard-catalog/text-area",
+   "/ms-agent-dotnet/generative-ui/components/standard-catalog/text-field",
+   "/ms-agent-dotnet/generative-ui/components/standard-catalog/title",
+   "/ms-agent-dotnet/generative-ui/components/standard-catalog/tooltip",
+   "/ms-agent-dotnet/generative-ui/components/standard-catalog/underline",
+   "/ms-agent-dotnet/generative-ui/components/standard-catalog/video",
+   "/ms-agent-dotnet/generative-ui/components/theming"
+  ],
+  "/ms-agent-dotnet/generative-ui/components/theming": [],
+  "/ms-agent-dotnet/generative-ui/components/surfaces": [
+   "/ms-agent-dotnet/generative-ui/components",
+   "/ms-agent-dotnet/generative-ui/components/catalogs"
+  ],
+  "/ms-agent-dotnet/generative-ui/components/transports": [
+   "/ms-agent-dotnet/generative-ui/components/markdown-mode",
+   "/ms-agent-dotnet/generative-ui/components/standard-catalog"
+  ],
+  "/ms-agent-dotnet/generative-ui/components/markdown-mode": [
+   "/ms-agent-dotnet/generative-ui/components/state-and-actions",
+   "/ms-agent-dotnet/generative-ui/components/surfaces",
+   "/ms-agent-dotnet/generative-ui/components/transports"
+  ],
+  "/ms-agent-dotnet/generative-ui/a2ui": [
+   "/ms-agent-dotnet/generative-ui/a2ui/dynamic-schema",
+   "/ms-agent-dotnet/generative-ui/a2ui/fixed-schema",
+   "/ms-agent-dotnet/generative-ui/a2ui/styling",
+   "/ms-agent-dotnet/generative-ui/components"
+  ],
+  "/ms-agent-dotnet/generative-ui/components/from-a2ui": [
+   "/ms-agent-dotnet/generative-ui/components/catalogs",
+   "/ms-agent-dotnet/generative-ui/components/markdown-mode",
+   "/ms-agent-dotnet/generative-ui/components/standard-catalog",
+   "/ms-agent-dotnet/generative-ui/components/state-and-actions",
+   "/ms-agent-dotnet/generative-ui/components/surfaces"
+  ],
+  "/ms-agent-dotnet/generative-ui/json-render": [
+   "/ms-agent-dotnet/generative-ui/hashbrown"
+  ],
+  "/ms-agent-dotnet/generative-ui/hashbrown": [
+   "/ms-agent-dotnet/generative-ui/json-render"
+  ],
+  "/ms-agent-dotnet/generative-ui/a2ui/dynamic-schema": [
+   "/ms-agent-dotnet/generative-ui/a2ui/fixed-schema"
+  ],
+  "/ms-agent-dotnet/generative-ui/mcp-apps": [
+   "/ms-agent-dotnet/intelligence/quickstart"
+  ],
+  "/ms-agent-dotnet/generative-ui/open-generative-ui": [
+   "/ms-agent-dotnet/frontend-tools"
+  ],
+  "/ms-agent-dotnet/generative-ui/a2ui/fixed-schema": [
+   "/ms-agent-dotnet/generative-ui/a2ui/advanced",
+   "/ms-agent-dotnet/generative-ui/a2ui/dynamic-schema"
+  ],
+  "/ms-agent-dotnet/shared-state": [
+   "/ms-agent-dotnet/inspector",
+   "/ms-agent-dotnet/programmatic-control",
+   "/ms-agent-dotnet/shared-state/agent-readonly",
+   "/ms-agent-dotnet/shared-state/rendering-in-app",
+   "/ms-agent-dotnet/shared-state/streaming"
+  ],
+  "/ms-agent-dotnet/shared-state/rendering-in-app": [
+   "/ms-agent-dotnet/shared-state",
+   "/ms-agent-dotnet/shared-state/agent-readonly",
+   "/ms-agent-dotnet/shared-state/streaming"
+  ],
+  "/ms-agent-dotnet/shared-state/streaming": [
+   "/ms-agent-dotnet/shared-state"
+  ],
+  "/ms-agent-dotnet/shared-state/agent-readonly": [
+   "/ms-agent-dotnet/inspector",
+   "/ms-agent-dotnet/shared-state",
+   "/ms-agent-dotnet/shared-state/streaming"
+  ],
+  "/ms-agent-dotnet/human-in-the-loop/useInterrupt": [
+   "/ms-agent-dotnet/human-in-the-loop"
+  ],
+  "/ms-agent-dotnet/human-in-the-loop": [
+   "/ms-agent-dotnet/human-in-the-loop/headless",
+   "/ms-agent-dotnet/human-in-the-loop/useInterrupt",
+   "/ms-agent-dotnet/inspector"
+  ],
+  "/ms-agent-dotnet/human-in-the-loop/headless": [
+   "/ms-agent-dotnet/human-in-the-loop",
+   "/ms-agent-dotnet/human-in-the-loop/useInterrupt"
+  ],
+  "/ms-agent-dotnet/human-in-the-loop/governed-actions": [
+   "/ms-agent-dotnet/frontend-tools",
+   "/ms-agent-dotnet/human-in-the-loop",
+   "/ms-agent-dotnet/human-in-the-loop/useInterrupt"
+  ],
+  "/ms-agent-dotnet/agent-app-context": [
+   "/ms-agent-dotnet/auth",
+   "/ms-agent-dotnet/quickstart"
+  ],
+  "/ms-agent-dotnet/inspector": [
+   "/ms-agent-dotnet/AG-UI-Streams",
+   "/ms-agent-dotnet/agent-config",
+   "/ms-agent-dotnet/agentic-protocols/ag-ui",
+   "/ms-agent-dotnet/backend/copilot-runtime",
+   "/ms-agent-dotnet/backend/runtime-endpoints",
+   "/ms-agent-dotnet/frontend-tools",
+   "/ms-agent-dotnet/generative-ui/components",
+   "/ms-agent-dotnet/headless-threads",
+   "/ms-agent-dotnet/intelligence/learned-skills",
+   "/ms-agent-dotnet/intelligence/overview",
+   "/ms-agent-dotnet/intelligence/quickstart",
+   "/ms-agent-dotnet/learning",
+   "/ms-agent-dotnet/quickstart",
+   "/ms-agent-dotnet/shared-state",
+   "/ms-agent-dotnet/shared-state/agent-readonly",
+   "/ms-agent-dotnet/troubleshooting/debug-mode",
+   "/ms-agent-dotnet/troubleshooting/error-debugging",
+   "/ms-agent-dotnet/vs-code-extension"
+  ],
+  "/ms-agent-dotnet/vs-code-extension": [
+   "/ms-agent-dotnet/troubleshooting/event-inspector",
+   "/ms-agent-dotnet/troubleshooting/hook-explorer"
+  ],
+  "/ms-agent-dotnet/programmatic-control": [
+   "/ms-agent-dotnet/headless",
+   "/ms-agent-dotnet/human-in-the-loop"
+  ],
+  "/ms-agent-harness-dotnet/quickstart": [
+   "/ms-agent-harness-dotnet/frontend-tools",
+   "/ms-agent-harness-dotnet/generative-ui/tool-rendering",
+   "/ms-agent-harness-dotnet/human-in-the-loop",
+   "/ms-agent-harness-dotnet/inspector",
+   "/ms-agent-harness-dotnet/intelligence/quickstart",
+   "/ms-agent-harness-dotnet/react-spa",
+   "/ms-agent-harness-dotnet/shared-state"
+  ],
+  "/ms-agent-harness-dotnet/webmcp": [
+   "/ms-agent-harness-dotnet/frontend-tools"
+  ],
+  "/ms-agent-harness-dotnet/build-with-agents": [],
+  "/ms-agent-harness-dotnet/telemetry": [],
+  "/ms-agent-harness-dotnet/multi-agent/subagents": [
+   "/ms-agent-harness-dotnet/shared-state",
+   "/ms-agent-harness-dotnet/shared-state/streaming"
+  ],
+  "/ms-agent-harness-dotnet/frontend-tools": [
+   "/ms-agent-harness-dotnet/generative-ui",
+   "/ms-agent-harness-dotnet/human-in-the-loop",
+   "/ms-agent-harness-dotnet/inspector"
+  ],
+  "/ms-agent-harness-dotnet/community-frameworks": [],
+  "/ms-agent-harness-dotnet/prebuilt-components/sidebar": [
+   "/ms-agent-harness-dotnet/custom-look-and-feel/slots",
+   "/ms-agent-harness-dotnet/migrate/v2",
+   "/ms-agent-harness-dotnet/prebuilt-components/chat",
+   "/ms-agent-harness-dotnet/prebuilt-components/chat-controls",
+   "/ms-agent-harness-dotnet/prebuilt-components/copilot-threads-drawer",
+   "/ms-agent-harness-dotnet/prebuilt-components/popup"
+  ],
+  "/ms-agent-harness-dotnet/prebuilt-components/chat": [
+   "/ms-agent-harness-dotnet/custom-look-and-feel/css",
+   "/ms-agent-harness-dotnet/custom-look-and-feel/headless-ui",
+   "/ms-agent-harness-dotnet/custom-look-and-feel/slots",
+   "/ms-agent-harness-dotnet/headless-threads",
+   "/ms-agent-harness-dotnet/migrate/v2",
+   "/ms-agent-harness-dotnet/prebuilt-components/copilot-threads-drawer",
+   "/ms-agent-harness-dotnet/prebuilt-components/popup",
+   "/ms-agent-harness-dotnet/prebuilt-components/sidebar"
+  ],
+  "/ms-agent-harness-dotnet/prebuilt-components/chat-controls": [
+   "/ms-agent-harness-dotnet/intelligence/capture-interactions"
+  ],
+  "/ms-agent-harness-dotnet/multimodal-attachments": [],
+  "/ms-agent-harness-dotnet/generative-ui/reasoning": [
+   "/ms-agent-harness-dotnet/custom-look-and-feel/reasoning-messages"
+  ],
+  "/ms-agent-harness-dotnet/voice": [
+   "/ms-agent-harness-dotnet/multimodal-attachments"
+  ],
+  "/ms-agent-harness-dotnet/headless-threads": [
+   "/ms-agent-harness-dotnet/intelligence/quickstart",
+   "/ms-agent-harness-dotnet/intelligence/self-hosting",
+   "/ms-agent-harness-dotnet/intelligence/threads-explained",
+   "/ms-agent-harness-dotnet/prebuilt-components/copilot-threads-drawer",
+   "/ms-agent-harness-dotnet/threads-import",
+   "/ms-agent-harness-dotnet/threads-lifecycle"
+  ],
+  "/ms-agent-harness-dotnet/prebuilt-components/copilot-threads-drawer": [
+   "/ms-agent-harness-dotnet/AG-UI-Streams",
+   "/ms-agent-harness-dotnet/headless-threads",
+   "/ms-agent-harness-dotnet/prebuilt-components/chat",
+   "/ms-agent-harness-dotnet/threads-lifecycle"
+  ],
+  "/ms-agent-harness-dotnet/custom-look-and-feel/css": [
+   "/ms-agent-harness-dotnet/custom-look-and-feel/headless-ui",
+   "/ms-agent-harness-dotnet/custom-look-and-feel/slots"
+  ],
+  "/ms-agent-harness-dotnet/prebuilt-components/popup": [
+   "/ms-agent-harness-dotnet/custom-look-and-feel/slots",
+   "/ms-agent-harness-dotnet/migrate/v2",
+   "/ms-agent-harness-dotnet/prebuilt-components/chat",
+   "/ms-agent-harness-dotnet/prebuilt-components/chat-controls",
+   "/ms-agent-harness-dotnet/prebuilt-components/sidebar"
+  ],
+  "/ms-agent-harness-dotnet/custom-look-and-feel/markdown": [
+   "/ms-agent-harness-dotnet/custom-look-and-feel/slots",
+   "/ms-agent-harness-dotnet/generative-ui/tool-rendering"
+  ],
+  "/ms-agent-harness-dotnet/custom-look-and-feel/headless-ui": [
+   "/ms-agent-harness-dotnet/custom-look-and-feel/slots",
+   "/ms-agent-harness-dotnet/programmatic-control"
+  ],
+  "/ms-agent-harness-dotnet/custom-look-and-feel/slots": [
+   "/ms-agent-harness-dotnet/custom-look-and-feel/markdown",
+   "/ms-agent-harness-dotnet/generative-ui/tool-rendering"
+  ],
+  "/ms-agent-harness-dotnet/custom-look-and-feel/reasoning-messages": [],
+  "/ms-agent-harness-dotnet/generative-ui/tool-based": [
+   "/ms-agent-harness-dotnet/custom-look-and-feel/headless-ui",
+   "/ms-agent-harness-dotnet/generative-ui/tool-rendering",
+   "/ms-agent-harness-dotnet/human-in-the-loop"
+  ],
+  "/ms-agent-harness-dotnet/generative-ui/tool-rendering": [],
+  "/ms-agent-harness-dotnet/generative-ui/components/catalogs": [
+   "/ms-agent-harness-dotnet/generative-ui/components",
+   "/ms-agent-harness-dotnet/generative-ui/components/standard-catalog",
+   "/ms-agent-harness-dotnet/generative-ui/components/state-and-actions"
+  ],
+  "/ms-agent-harness-dotnet/generative-ui/components/standard-catalog": [
+   "/ms-agent-harness-dotnet/generative-ui/components/catalogs",
+   "/ms-agent-harness-dotnet/generative-ui/components/standard-catalog/audio-player",
+   "/ms-agent-harness-dotnet/generative-ui/components/standard-catalog/badge",
+   "/ms-agent-harness-dotnet/generative-ui/components/standard-catalog/blockquote",
+   "/ms-agent-harness-dotnet/generative-ui/components/standard-catalog/bold",
+   "/ms-agent-harness-dotnet/generative-ui/components/standard-catalog/box",
+   "/ms-agent-harness-dotnet/generative-ui/components/standard-catalog/button",
+   "/ms-agent-harness-dotnet/generative-ui/components/standard-catalog/caption",
+   "/ms-agent-harness-dotnet/generative-ui/components/standard-catalog/card",
+   "/ms-agent-harness-dotnet/generative-ui/components/standard-catalog/carousel",
+   "/ms-agent-harness-dotnet/generative-ui/components/standard-catalog/chart",
+   "/ms-agent-harness-dotnet/generative-ui/components/standard-catalog/check-box",
+   "/ms-agent-harness-dotnet/generative-ui/components/standard-catalog/choice-picker",
+   "/ms-agent-harness-dotnet/generative-ui/components/standard-catalog/citation",
+   "/ms-agent-harness-dotnet/generative-ui/components/standard-catalog/code",
+   "/ms-agent-harness-dotnet/generative-ui/components/standard-catalog/column",
+   "/ms-agent-harness-dotnet/generative-ui/components/standard-catalog/date-time-input",
+   "/ms-agent-harness-dotnet/generative-ui/components/standard-catalog/divider",
+   "/ms-agent-harness-dotnet/generative-ui/components/standard-catalog/entity-card",
+   "/ms-agent-harness-dotnet/generative-ui/components/standard-catalog/favicon",
+   "/ms-agent-harness-dotnet/generative-ui/components/standard-catalog/flashcard-flip",
+   "/ms-agent-harness-dotnet/generative-ui/components/standard-catalog/flow",
+   "/ms-agent-harness-dotnet/generative-ui/components/standard-catalog/follow-up",
+   "/ms-agent-harness-dotnet/generative-ui/components/standard-catalog/form",
+   "/ms-agent-harness-dotnet/generative-ui/components/standard-catalog/grid",
+   "/ms-agent-harness-dotnet/generative-ui/components/standard-catalog/html-view",
+   "/ms-agent-harness-dotnet/generative-ui/components/standard-catalog/icon",
+   "/ms-agent-harness-dotnet/generative-ui/components/standard-catalog/image",
+   "/ms-agent-harness-dotnet/generative-ui/components/standard-catalog/image-grid",
+   "/ms-agent-harness-dotnet/generative-ui/components/standard-catalog/italic",
+   "/ms-agent-harness-dotnet/generative-ui/components/standard-catalog/label",
+   "/ms-agent-harness-dotnet/generative-ui/components/standard-catalog/link",
+   "/ms-agent-harness-dotnet/generative-ui/components/standard-catalog/link-card",
+   "/ms-agent-harness-dotnet/generative-ui/components/standard-catalog/list",
+   "/ms-agent-harness-dotnet/generative-ui/components/standard-catalog/map",
+   "/ms-agent-harness-dotnet/generative-ui/components/standard-catalog/markdown",
+   "/ms-agent-harness-dotnet/generative-ui/components/standard-catalog/math",
+   "/ms-agent-harness-dotnet/generative-ui/components/standard-catalog/modal",
+   "/ms-agent-harness-dotnet/generative-ui/components/standard-catalog/popover",
+   "/ms-agent-harness-dotnet/generative-ui/components/standard-catalog/pressable",
+   "/ms-agent-harness-dotnet/generative-ui/components/standard-catalog/pulse-indicator",
+   "/ms-agent-harness-dotnet/generative-ui/components/standard-catalog/radio",
+   "/ms-agent-harness-dotnet/generative-ui/components/standard-catalog/radio-group",
+   "/ms-agent-harness-dotnet/generative-ui/components/standard-catalog/row",
+   "/ms-agent-harness-dotnet/generative-ui/components/standard-catalog/segmented-control",
+   "/ms-agent-harness-dotnet/generative-ui/components/standard-catalog/select",
+   "/ms-agent-harness-dotnet/generative-ui/components/standard-catalog/shimmer-text",
+   "/ms-agent-harness-dotnet/generative-ui/components/standard-catalog/slider",
+   "/ms-agent-harness-dotnet/generative-ui/components/standard-catalog/spacer",
+   "/ms-agent-harness-dotnet/generative-ui/components/standard-catalog/strikethrough",
+   "/ms-agent-harness-dotnet/generative-ui/components/standard-catalog/svg",
+   "/ms-agent-harness-dotnet/generative-ui/components/standard-catalog/table",
+   "/ms-agent-harness-dotnet/generative-ui/components/standard-catalog/tabs",
+   "/ms-agent-harness-dotnet/generative-ui/components/standard-catalog/text",
+   "/ms-agent-harness-dotnet/generative-ui/components/standard-catalog/text-area",
+   "/ms-agent-harness-dotnet/generative-ui/components/standard-catalog/text-field",
+   "/ms-agent-harness-dotnet/generative-ui/components/standard-catalog/title",
+   "/ms-agent-harness-dotnet/generative-ui/components/standard-catalog/tooltip",
+   "/ms-agent-harness-dotnet/generative-ui/components/standard-catalog/underline",
+   "/ms-agent-harness-dotnet/generative-ui/components/standard-catalog/video",
+   "/ms-agent-harness-dotnet/generative-ui/components/theming"
+  ],
+  "/ms-agent-harness-dotnet/generative-ui/components/surfaces": [
+   "/ms-agent-harness-dotnet/generative-ui/components",
+   "/ms-agent-harness-dotnet/generative-ui/components/catalogs"
+  ],
+  "/ms-agent-harness-dotnet/generative-ui/components/state-and-actions": [
+   "/ms-agent-harness-dotnet/generative-ui/components/catalogs"
+  ],
+  "/ms-agent-harness-dotnet/generative-ui/components": [
+   "/ms-agent-harness-dotnet/generative-ui/components/catalogs",
+   "/ms-agent-harness-dotnet/generative-ui/components/from-a2ui",
+   "/ms-agent-harness-dotnet/generative-ui/components/markdown-mode",
+   "/ms-agent-harness-dotnet/generative-ui/components/standard-catalog",
+   "/ms-agent-harness-dotnet/generative-ui/components/state-and-actions",
+   "/ms-agent-harness-dotnet/generative-ui/components/surfaces",
+   "/ms-agent-harness-dotnet/generative-ui/components/theming",
+   "/ms-agent-harness-dotnet/generative-ui/components/transports",
+   "/ms-agent-harness-dotnet/inspector"
+  ],
+  "/ms-agent-harness-dotnet/generative-ui/components/theming": [],
+  "/ms-agent-harness-dotnet/generative-ui/a2ui": [
+   "/ms-agent-harness-dotnet/generative-ui/a2ui/dynamic-schema",
+   "/ms-agent-harness-dotnet/generative-ui/a2ui/fixed-schema",
+   "/ms-agent-harness-dotnet/generative-ui/a2ui/styling",
+   "/ms-agent-harness-dotnet/generative-ui/components"
+  ],
+  "/ms-agent-harness-dotnet/generative-ui/components/transports": [
+   "/ms-agent-harness-dotnet/generative-ui/components/markdown-mode",
+   "/ms-agent-harness-dotnet/generative-ui/components/standard-catalog"
+  ],
+  "/ms-agent-harness-dotnet/generative-ui/components/markdown-mode": [
+   "/ms-agent-harness-dotnet/generative-ui/components/state-and-actions",
+   "/ms-agent-harness-dotnet/generative-ui/components/surfaces",
+   "/ms-agent-harness-dotnet/generative-ui/components/transports"
+  ],
+  "/ms-agent-harness-dotnet/generative-ui/json-render": [
+   "/ms-agent-harness-dotnet/generative-ui/hashbrown"
+  ],
+  "/ms-agent-harness-dotnet/generative-ui/components/from-a2ui": [
+   "/ms-agent-harness-dotnet/generative-ui/components/catalogs",
+   "/ms-agent-harness-dotnet/generative-ui/components/markdown-mode",
+   "/ms-agent-harness-dotnet/generative-ui/components/standard-catalog",
+   "/ms-agent-harness-dotnet/generative-ui/components/state-and-actions",
+   "/ms-agent-harness-dotnet/generative-ui/components/surfaces"
+  ],
+  "/ms-agent-harness-dotnet/generative-ui/hashbrown": [
+   "/ms-agent-harness-dotnet/generative-ui/json-render"
+  ],
+  "/ms-agent-harness-dotnet/shared-state": [
+   "/ms-agent-harness-dotnet/inspector",
+   "/ms-agent-harness-dotnet/programmatic-control",
+   "/ms-agent-harness-dotnet/shared-state/agent-readonly",
+   "/ms-agent-harness-dotnet/shared-state/rendering-in-app",
+   "/ms-agent-harness-dotnet/shared-state/streaming"
+  ],
+  "/ms-agent-harness-dotnet/shared-state/rendering-in-app": [
+   "/ms-agent-harness-dotnet/shared-state",
+   "/ms-agent-harness-dotnet/shared-state/agent-readonly",
+   "/ms-agent-harness-dotnet/shared-state/streaming"
+  ],
+  "/ms-agent-harness-dotnet/generative-ui/open-generative-ui": [
+   "/ms-agent-harness-dotnet/frontend-tools"
+  ],
+  "/ms-agent-harness-dotnet/generative-ui/a2ui/dynamic-schema": [
+   "/ms-agent-harness-dotnet/generative-ui/a2ui/fixed-schema"
+  ],
+  "/ms-agent-harness-dotnet/generative-ui/mcp-apps": [
+   "/ms-agent-harness-dotnet/intelligence/quickstart"
+  ],
+  "/ms-agent-harness-dotnet/generative-ui/a2ui/fixed-schema": [
+   "/ms-agent-harness-dotnet/generative-ui/a2ui/advanced",
+   "/ms-agent-harness-dotnet/generative-ui/a2ui/dynamic-schema"
+  ],
+  "/ms-agent-harness-dotnet/shared-state/agent-readonly": [
+   "/ms-agent-harness-dotnet/inspector",
+   "/ms-agent-harness-dotnet/shared-state",
+   "/ms-agent-harness-dotnet/shared-state/streaming"
+  ],
+  "/ms-agent-harness-dotnet/human-in-the-loop": [
+   "/ms-agent-harness-dotnet/human-in-the-loop/headless",
+   "/ms-agent-harness-dotnet/human-in-the-loop/useInterrupt",
+   "/ms-agent-harness-dotnet/inspector"
+  ],
+  "/ms-agent-harness-dotnet/human-in-the-loop/useInterrupt": [
+   "/ms-agent-harness-dotnet/human-in-the-loop"
+  ],
+  "/ms-agent-harness-dotnet/human-in-the-loop/headless": [
+   "/ms-agent-harness-dotnet/human-in-the-loop",
+   "/ms-agent-harness-dotnet/human-in-the-loop/useInterrupt"
+  ],
+  "/ms-agent-harness-dotnet/vs-code-extension": [
+   "/ms-agent-harness-dotnet/troubleshooting/event-inspector",
+   "/ms-agent-harness-dotnet/troubleshooting/hook-explorer"
+  ],
+  "/ms-agent-harness-dotnet/human-in-the-loop/governed-actions": [
+   "/ms-agent-harness-dotnet/frontend-tools",
+   "/ms-agent-harness-dotnet/human-in-the-loop",
+   "/ms-agent-harness-dotnet/human-in-the-loop/useInterrupt"
+  ],
+  "/ms-agent-harness-dotnet/agent-app-context": [
+   "/ms-agent-harness-dotnet/auth",
+   "/ms-agent-harness-dotnet/quickstart"
+  ],
+  "/ms-agent-harness-dotnet/inspector": [
+   "/ms-agent-harness-dotnet/AG-UI-Streams",
+   "/ms-agent-harness-dotnet/agent-config",
+   "/ms-agent-harness-dotnet/agentic-protocols/ag-ui",
+   "/ms-agent-harness-dotnet/backend/copilot-runtime",
+   "/ms-agent-harness-dotnet/backend/runtime-endpoints",
+   "/ms-agent-harness-dotnet/frontend-tools",
+   "/ms-agent-harness-dotnet/generative-ui/components",
+   "/ms-agent-harness-dotnet/headless-threads",
+   "/ms-agent-harness-dotnet/intelligence/learned-skills",
+   "/ms-agent-harness-dotnet/intelligence/overview",
+   "/ms-agent-harness-dotnet/intelligence/quickstart",
+   "/ms-agent-harness-dotnet/learning",
+   "/ms-agent-harness-dotnet/quickstart",
+   "/ms-agent-harness-dotnet/shared-state",
+   "/ms-agent-harness-dotnet/shared-state/agent-readonly",
+   "/ms-agent-harness-dotnet/troubleshooting/debug-mode",
+   "/ms-agent-harness-dotnet/troubleshooting/error-debugging",
+   "/ms-agent-harness-dotnet/vs-code-extension"
+  ],
+  "/ms-agent-harness-dotnet/programmatic-control": [
+   "/ms-agent-harness-dotnet/headless",
+   "/ms-agent-harness-dotnet/human-in-the-loop"
+  ]
+ }
+}
